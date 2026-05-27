@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Md. Mahinul Kabir 👋
 
-<!--
-**Mahinul-Kabir/Mahinul-Kabir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+- SSC 2027 Science Student
+- Interested in Robotics, IoT, Linux and Cybersecurity
+- Learning Embedded Systems and Automation
+- Graphic Designer (Social Media & Advertisement Creatives)
 
-Here are some ideas to get you started:
+## Technical Interests
+- Arduino
+- ESP8266 / NodeMCU
+- Linux / Red Hat
+- IoT
+- Robotics
+- Cybersecurity
+- n8n Automation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- Advanced QTR Line Follower Robot
+- Sonar Cave Detection Robot
+- Smart Plant Watering System
+- ESP8266 Home Automation
+
+## Connect With Me
+- Email: mahinulkabir154@gmail.com
